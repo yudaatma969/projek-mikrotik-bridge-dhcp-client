@@ -2,7 +2,7 @@
 
 # konfigurasi Bridge x DHCP client pada Winbox Mikrotik
 
-*Nama:* Fathan Ayudatama 
+*Nama:* FATHAN AYUDATAMA
 *Kelas:* 10  
 *Perangkat:* MikroTik RB941-2nD (RouterOS v7.17.2)
 
