@@ -1,7 +1,9 @@
 # projek-mikrotik-bridge-dhcp-client
-# konfigurasi Bridge x DHCP client
-**Nama : Fathan Ayudatama
-Kelas : X Tjkt
+
+# konfigurasi Bridge x DHCP client pada Winbox Mikrotik
+
+**Nama :** Fathan Ayudatama
+**Kelas :** X Tjkt
 Deskripsi Proyek :
 Proyek MikroTik Bridge dan DHCP Client
 Proyek ini bertujuan untuk mempelajari dan menerapkan konfigurasi jaringan menggunakan router MikroTik hAP lite melalui aplikasi Winbox (GUI).
