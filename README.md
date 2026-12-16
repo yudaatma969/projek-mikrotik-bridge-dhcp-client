@@ -17,6 +17,7 @@ TOPOLOGI JARINGAN MIKROTIK BRIDGE-LAN & DHCP CLIENT
 
 <img width="227" height="328" alt="image" src="https://github.com/user-attachments/assets/5e32d2af-49df-4dc7-89d9-aa215de3e9e6" />
 
+
 Manfaat Projek MikroTik Bridge dan DHCP Client :
 
 1.Menggabungkan beberapa port Ethernet menjadi satu jaringan melalui fitur Bridge.
