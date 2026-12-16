@@ -16,3 +16,11 @@ Konfigurasi yang dilakukan meliputi pembuatan Bridge-LAN, penggabungan beberapa 
 TOPOLOGI JARINGAN MIKROTIK BRIDGE-LAN & DHCP CLIENT
 
 <img width="227" height="328" alt="image" src="https://github.com/user-attachments/assets/5e32d2af-49df-4dc7-89d9-aa215de3e9e6" />
+
+Manfaat Projek MikroTik Bridge dan DHCP Client :
+
+1.Menggabungkan beberapa port Ethernet menjadi satu jaringan melalui fitur Bridge.
+2.Mempermudah pembagian koneksi jaringan dari router utama ke perangkat PC.
+3.Mendapatkan alamat IP secara otomatis melalui DHCP Client tanpa mengatur IP secara manual.
+4.Mempermudah pengelolaan jaringan menggunakan Winbox dengan tampilan GUI.
+5.Memahami dasar konfigurasi MikroTik, khususnya Bridge, DHCP Client, dan pengujian koneksi.
